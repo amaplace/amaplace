@@ -16,7 +16,7 @@ Sous le préau de l’école de Saint-Yon. C’est à coté de la salle où nous
 
 ### A quelle heure ? : s’inscrire au planning
 
-**A partir de 17h pour ceux qui viennent chercher leur panier**. Comme la semaine dernière, afin de minimiser le nombre de personnes présentes sur le site, nous vous demandons de bien vouloir pour inscrire au planning : \
+**A partir de 17h pour ceux qui viennent chercher leur panier**. Comme la semaine dernière, afin de minimiser le nombre de personnes présentes sur le site, nous vous demandons de bien vouloir pour inscrire au planning : 
 
 <https://bit.ly/39xfdjR>
 

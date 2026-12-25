@@ -5,7 +5,7 @@ weight: 20
 photo: "couverture.jpg"
 ---
 
-Vous pouvez télécharger le [bulletin d’adhésion saison 2025-2026 (PDF)](BulletinAdhesionAMAPlace2025-2026.pdf)
+{{< bouton "BulletinAdhesionAMAPlace2025-2026.pdf" "Télécharger le bulletin d’adhésion saison 2025-2026 (PDF)" >}}
 
 ## Pourquoi ?
 
@@ -17,7 +17,7 @@ AMAPLACE est en perpétuelle construction, participez et elle sera ce que vous e
 
 Si vous souhaitez vous associer aux autres amapiens dans l’AMAPLACE, il vous faut :
 
-- Etre prêt à adhérer à la c[harte des AMAP](https://amap-idf.org/les-amap/la-charte) et aux [statuts](/lassociation/les-statuts/) d’AMAPlace
+- Etre prêt à adhérer à la [charte des AMAP](https://amap-idf.org/les-amap/la-charte) et aux [statuts](/lassociation/les-statuts/) d’AMAPlace
 - Etre prêt à vous engager (au sens associatif), à participer par votre temps et vos actions. Un engagement minimal pourrait être d’une fois 3 heures, chaque trimestre (en plus de venir chercher vos propres paniers). Vous pouvez participer à la distribution, proposer des recettes appropriées aux légumes des paniers, …
 - Remplir le bulletin d’adhésion et y joindre votre cotisation.
 - Signer un contrat avec au-moins un [producteur.](/nos-producteurs/)

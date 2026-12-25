@@ -18,11 +18,11 @@ Pour avoir une idée claire, il faut souvent comparer des produits comparables, 
 Vous connaissez « la ruche qui dit oui » ? c’est comme une épicerie, où l’on achète sur internet ses produits, a priori sélectionnés pour être originaires de producteurs locaux et de qualité. Et une fois payés, on vient les chercher, un peu comme dans une AMAP, dans une ambiance conviviale.
 {{< /photo-texte >}}
 
-Oui mais…\
+Oui mais…
 
 A titre de comparatif, voici des asperges vertes produites par notre producteur Nicolas Charron, vendues en botte de 500g à « la ruche qui dit oui »
 
-https://alamaison.laruchequiditoui.fr/producteur/nicolas-charron\
+https://alamaison.laruchequiditoui.fr/producteur/nicolas-charron
 
 Pour la somme de 8.5€ les 500g. Nous les avons à 5€ !
 

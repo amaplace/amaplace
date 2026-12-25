@@ -14,4 +14,4 @@ photo: "couverture.jpg"
 
 Vous n’avez aucune obligation de participer si ce n’est que c’est l’esprit d’une amap de s’engager auprès du producteur.
 
-Mais vous devez être adhérents de AMAPlace pour participer au titre de l’association (vous êtes actuellement tous adhérents au moins jusqu’au 10 avril, voire plus tard si vous renouvelez votre adhésion) Vous pouvez participer en n’étant pas adhérents AMAPlace, invités par Fermelt : parlez-nous en.\
+Mais vous devez être adhérents de AMAPlace pour participer au titre de l’association (vous êtes actuellement tous adhérents au moins jusqu’au 10 avril, voire plus tard si vous renouvelez votre adhésion) Vous pouvez participer en n’étant pas adhérents AMAPlace, invités par Fermelt : parlez-nous en.

@@ -10,7 +10,7 @@ photo: "couverture.jpg"
 
 Cuisine, jardinage, etc. AMAPlace proposera des ateliers à ses membres au cours de l’année.
 
-Nous vous invitons à suggérer des idées d’atelier via le [formulaire de contact](/contact/), et à consulter les billets concernant les ateliers passés et programmés.\
+Nous vous invitons à suggérer des idées d’atelier via le [formulaire de contact](/contact/), et à consulter les billets concernant les ateliers passés et programmés.
 
 ## Visites
 

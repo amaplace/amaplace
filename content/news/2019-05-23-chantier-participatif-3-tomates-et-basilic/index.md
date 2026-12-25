@@ -11,4 +11,4 @@ Oui, mais pour cela, il faut les avoir plantés auparavant…
 
 Fermelt vous invite à participer au repiquage des plants de tomates et de basilic, le samedi 1er juin 2019, à la ferme de la Madeleine à St-Yon.
 
-Si vous êtes intéressé(e), merci de vous faire connaître auprès de l’AMAP ou bien directement de Fermelt.\
+Si vous êtes intéressé(e), merci de vous faire connaître auprès de l’AMAP ou bien directement de Fermelt.

@@ -10,10 +10,8 @@ contrats: [{"nom": "Contrat petits fruits", "fichier": "Contrat-petits-fruits-20
 photo: "01.jpg"
 ---
 
-## Le contrat
-
 {{< photo-texte position="droite" photos="01.jpg" >}}
-Le mot du producteur Vincent Lagrue
+## Le mot du producteur Vincent Lagrue
 
 J’ai créé en 2019 une exploitation agricole centrée sur la culture de petits fruits rouges selon le cahier des charges de l’agriculture biologique. Le jardin se compose de plusieurs parcelles de petits fruits, une large allée relie les espaces, de part et d’autre un « massif de biodiversité » composé d’arbres fruitiers, de plantes aromatiques, de plantes mellifères… offrent des refuges aux auxiliaires.
 

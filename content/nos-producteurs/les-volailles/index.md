@@ -14,11 +14,6 @@ photo: "couverture.jpg"
 Les oeufs et les conserves de volaille proviennent de la [Ferme du Pignon Blanc](https://www.fermedupignonblanc.fr) de *Sylvain et Lilia Barbery*, située à Corbreuse, près de Dourdan.
 
 {{< photo-texte position="droite" photos="01.jpg" >}}
-## Les contrats
-
-- [Télécharger le contrat OEUFS ici (PDF).](Contrat_oeufs_AMAPLACE_2025.pdf)
-- [Télécharger le contrat conserves de volailles ici (PDF)](Contrat_ConservesVolailles_AMAPLACE_2025.pdf)
-
 ## Informations diverses
 
 En cas d’absence, l’adhérente gère la récupération de ses œufs, par la personne de son choix en l’indiquant à Amaplace. L’ahhérent.e joint à ce contrat signé, entre 1 et 3 chèques à l’ordre de Sylvain BARBERY, datés du jour de leur création.
