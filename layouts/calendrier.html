@@ -1,0 +1,14 @@
+{{ define "main" }}
+{{ partial "titre-page.html" (dict "titre" .Title "surtitre" "Événements") }}
+{{ $futurs := slice }}{{ $passes := slice }}
+{{ range hugo.Data.evenements }}
+  {{ $f := partial "heure.html" (.fin | default .debut) }}
+  {{ if and ($f.After now) }}{{ $futurs = $futurs | append . }}{{ else }}{{ $passes = $passes | append . }}{{ end }}
+{{ end }}
+<div class="cadre bloc-page seul">
+  <h2 class="annee">À venir</h2>
+  {{ with sort $futurs "debut" }}{{ range . }}{{ partial "evenement.html" . }}{{ end }}{{ else }}<p>Aucun événement annoncé pour l’instant. Les distributions ont lieu {{ site.Params.distribution.quand | strings.FirstUpper | replaceRE "^Le" "le" }} : {{ site.Params.distribution.lieu }}.</p>{{ end }}
+  <h2 class="annee">Événements passés</h2>
+  {{ range sort $passes "debut" "desc" }}{{ partial "evenement.html" . }}{{ end }}
+</div>
+{{ end }}

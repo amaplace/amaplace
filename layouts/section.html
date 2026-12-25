@@ -1,0 +1,11 @@
+{{ define "main" }}
+{{ $sur := "" }}{{ with .Parent }}{{ if not .IsHome }}{{ $sur = .LinkTitle }}{{ end }}{{ end }}
+{{ partial "titre-page.html" (dict "titre" .Title "surtitre" $sur "chapeau" .Params.chapeau) }}
+<div class="cadre bloc-page{{ if not .Content }} seul{{ end }}">
+  {{ with .Content }}<div class="prose">{{ partial "typo.html" . }}</div>{{ end }}
+  {{ with .Pages }}
+  <nav class="voisins" aria-label="Pages"><ul>
+    {{ range . }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>{{ end }}
+  </ul></nav>{{ end }}
+</div>
+{{ end }}

@@ -1,0 +1,26 @@
+{{- $p := . -}}
+<header class="entete">
+  <div class="cadre entete-ligne">
+    <a class="marque" href="{{ relURL "" }}"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 29V13" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/><path d="M16 15C16 7 10 3 3 3c0 8 5 12.500 13 12zM16 21c0-7 5-10 12-10 0 7-4.500 11-12 10z" fill="currentColor"/></svg>{{ site.Title }}</a>
+    <button class="burger" aria-expanded="false" aria-controls="menu"><span></span><span></span><span class="cache">Menu</span></button>
+    <nav id="menu" class="menu" aria-label="Menu principal">
+      <ul>
+      {{- range site.Menus.main }}
+        {{- $enfants := slice }}
+        {{- range .Children }}{{ $enfants = $enfants | append (dict "nom" .Name "url" .URL "page" .Page) }}{{ end }}
+        {{- with .Params.enfants }}{{ with site.GetPage . }}{{ range .Pages.ByWeight }}{{ if and .Weight (ne .Params.groupe "archive") (ne .Params.groupe "moment") }}{{ $enfants = $enfants | append (dict "nom" (.Params.produit | default .LinkTitle) "url" .RelPermalink "page" .) }}{{ end }}{{ end }}{{ end }}{{ end }}
+        {{- $actif := false }}{{ with .Page }}{{ if or (eq . $p) ($p.IsDescendant .) }}{{ $actif = true }}{{ end }}{{ end }}
+        <li{{ if $enfants }} class="parent"{{ end }}>
+          <a href="{{ .URL }}"{{ if $actif }} class="actif"{{ end }}>{{ .Name }}</a>
+          {{- if $enfants }}
+          <button class="deplier" aria-expanded="false" aria-label="Sous-menu {{ .Name }}"><svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.500 6 6.500 11 1.500" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+          <ul class="sous-menu{{ if gt (len $enfants) 8 }} large{{ end }}">
+            {{- range $enfants }}<li><a href="{{ .url }}"{{ if eq .page $p }} aria-current="page"{{ end }}>{{ .nom }}</a></li>{{ end -}}
+          </ul>
+          {{- end }}
+        </li>
+      {{- end }}
+      </ul>
+    </nav>
+  </div>
+</header>

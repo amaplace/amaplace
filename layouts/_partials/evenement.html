@@ -1,0 +1,9 @@
+{{- $d := partial "heure.html" .debut -}}
+<article class="evenement">
+  <p class="jour"><strong>{{ $d.Day }}</strong> {{ $d | time.Format "January" }}<br>{{ $d.Year }}</p>
+  <div class="prose">
+    <h3>{{ partial "typo.html" .titre }}</h3>
+    <p class="infos">{{ $d.Format "15h04" | replaceRE "^0" "" }}{{ with .fin }} – {{ (partial "heure.html" .).Format "15h04" | replaceRE "^0" "" }}{{ end }}{{ with .lieu }}, {{ . }}{{ end }}{{ if .regulier }} (événement régulier){{ end }}</p>
+    {{ with .texte }}{{ partial "typo.html" (site.Home.RenderString (dict "display" "block") .) }}{{ end }}
+  </div>
+</article>

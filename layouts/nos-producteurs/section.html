@@ -1,0 +1,10 @@
+{{ define "main" }}
+{{ partial "titre-page.html" (dict "titre" .Title "chapeau" .Params.chapeau) }}
+<div class="cadre bloc-page seul">
+  <div class="grille-producteurs">{{ range where .Pages.ByWeight "Params.groupe" "annee" }}{{ partial "carte-producteur.html" . }}{{ end }}</div>
+  {{ with where .Pages.ByWeight "Params.groupe" "moment" }}
+  <h2 class="annee">Plus à l’AMAP en ce moment…</h2>
+  <div class="grille-producteurs">{{ range . }}{{ partial "carte-producteur.html" . }}{{ end }}</div>
+  {{ end }}
+</div>
+{{ end }}

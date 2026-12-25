@@ -1,0 +1,149 @@
+# ─────────────────────────────────────────────────────────────
+#  RÉGLAGES DU SITE AMAPLACE
+#  Tout ce qui se personnalise sans toucher au code est ici.
+# ─────────────────────────────────────────────────────────────
+
+baseURL = "https://nicolasaunai.github.io/amaplace/"
+title = "AMAPlace"
+locale = "fr"
+defaultContentLanguage = "fr"
+enableRobotsTXT = true
+timeZone = "Europe/Paris"
+titleCaseStyle = "none"
+buildFuture = true   # un article daté de demain est publié tout de suite
+
+[params]
+description = "AMAP de Breuillet, Saint-Yon et Courson-Monteloup : des produits locaux et bio, en direct des producteurs."
+photo_accueil = "images/accueil.jpg"   # fichier placé dans assets/
+
+# ── Couleurs ────────────────────────────────────────────────
+[params.couleurs]
+principale = "#1f5a36"   # vert feuille : boutons, liens, bandeaux
+vive       = "#b9d65a"   # vert pousse : détails sur fond foncé
+accent     = "#c8402a"   # rouge tomate : étiquettes
+fond       = "#ffffff"
+fond_doux  = "#f0f5ea"   # fond des sections alternées
+texte      = "#1c2a21"
+
+# ── Polices (fichiers dans static/fonts, déclarés dans assets/css/style.css)
+[params.polices]
+titres = "Bricolage Grotesque"
+texte  = "Figtree"
+
+# ── Distributions ───────────────────────────────────────────
+[params.distribution]
+quand = "Le vendredi, de 18h30 à 19h30"
+lieu  = "Bungalow rue des Prairies, derrière le tennis, à Breuillet"
+
+# ── Contact ─────────────────────────────────────────────────
+[params.contact]
+email = "contact@amaplace.net"
+sujets = [
+  "J'ai une question sur l'adhésion",
+  "J'ai une question sur un contrat",
+  "J'ai une question sur les distributions",
+  "Je suis producteur et souhaite proposer mes produits",
+  "J'ai une idée d'atelier",
+  "Autre",
+]
+
+[params.reseaux]
+Facebook = "https://www.facebook.com/AMAPlaceAsso/"
+Twitter  = "https://twitter.com/AMAPlace_"
+
+# ── Menu ────────────────────────────────────────────────────
+# "enfants" remplit le sous-menu automatiquement avec les pages du dossier.
+[[menus.main]]
+name = "L’association"
+pageRef = "/lassociation"
+weight = 10
+[menus.main.params]
+enfants = "/lassociation"
+
+[[menus.main]]
+name = "Nos produits"
+pageRef = "/nos-producteurs"
+weight = 20
+[menus.main.params]
+enfants = "/nos-producteurs"
+
+[[menus.main]]
+name = "Événements"
+identifier = "evenements"
+pageRef = "/news"
+weight = 30
+[[menus.main]]
+name = "Calendrier"
+parent = "evenements"
+pageRef = "/calendar"
+weight = 1
+[[menus.main]]
+name = "Distributions"
+parent = "evenements"
+pageRef = "/categories/distributions"
+weight = 2
+[[menus.main]]
+name = "Chantiers participatifs"
+parent = "evenements"
+pageRef = "/categories/chantier-participatif"
+weight = 3
+[[menus.main]]
+name = "Ateliers"
+parent = "evenements"
+pageRef = "/categories/ateliers"
+weight = 4
+[[menus.main]]
+name = "Visites"
+parent = "evenements"
+pageRef = "/categories/visites"
+weight = 5
+
+[[menus.main]]
+name = "FAQ"
+pageRef = "/faq"
+weight = 40
+[[menus.main]]
+name = "Contact"
+pageRef = "/contact"
+weight = 50
+
+# ─────────────────────────────────────────────────────────────
+#  Technique : à ne modifier qu'en connaissance de cause
+# ─────────────────────────────────────────────────────────────
+[taxonomies]
+category = "categories"
+tag = "tags"
+
+[permalinks.page]
+news = "/:slug/"
+[permalinks.taxonomy]
+categories = "/category/"
+tags = "/tag/"
+[permalinks.term]
+categories = "/category/:slug/"
+tags = "/tag/:slug/"
+
+[frontmatter]
+date = ["date", ":filename"]
+
+[pagination]
+pagerSize = 24
+
+[imaging.webp]
+quality = 76
+[imaging.jpeg]
+quality = 80
+
+[markup.goldmark.renderer]
+unsafe = true
+
+[outputs]
+home = ["html", "rss"]
+section = ["html"]
+taxonomy = ["html"]
+term = ["html"]
+
+# Seules les photos réellement affichées sont publiées
+[[cascade]]
+[cascade.build]
+publishResources = false

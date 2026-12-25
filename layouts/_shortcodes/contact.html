@@ -1,0 +1,6 @@
+{{- $c := site.Params.contact -}}
+<p>Choisissez le sujet de votre message : votre messagerie s’ouvrira avec l’adresse et l’objet déjà remplis.</p>
+<ul class="sujets">{{ range $c.sujets }}<li><a href="{{ printf "mailto:%s?subject=%s" $c.email (replace (urlquery .) "+" "%20") | safeURL }}">{{ . }}</a></li>{{ end }}</ul>
+<p>Vous pouvez aussi écrire directement à <a href="mailto:{{ $c.email }}">{{ $c.email }}</a>.</p>
+<h2>Nous rencontrer</h2>
+<p>{{ site.Params.distribution.quand }}, pendant les distributions : {{ site.Params.distribution.lieu }}.</p>

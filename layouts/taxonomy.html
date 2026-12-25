@@ -1,0 +1,4 @@
+{{ define "main" }}
+{{ partial "titre-page.html" (dict "titre" "Catégories") }}
+<div class="cadre bloc-page seul"><nav class="voisins"><ul>{{ range .Pages }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul></nav></div>
+{{ end }}

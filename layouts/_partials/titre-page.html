@@ -1,0 +1,7 @@
+<header class="titre-page">
+  <div class="cadre">
+    {{- with .surtitre }}<p class="surtitre">{{ . }}</p>{{ end }}
+    <h1>{{ partial "typo.html" .titre }}</h1>
+    {{- with .chapeau }}<p class="chapeau">{{ . | markdownify }}</p>{{ end }}
+  </div>
+</header>

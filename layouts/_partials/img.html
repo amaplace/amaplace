@@ -1,0 +1,13 @@
+{{- /* Image adaptée à l'écran, en WebP. Paramètres : img, alt, sizes, tailles, classe, prioritaire */ -}}
+{{- $img := .img -}}
+{{- $src := slice -}}{{- $def := "" -}}{{- $w := 0 -}}{{- $h := 0 -}}
+{{- range (.tailles | default (slice 480 960 1600)) -}}
+  {{- $t := . -}}{{- if gt $t $img.Width }}{{ $t = $img.Width }}{{ end -}}
+  {{- if ne $t $w -}}
+    {{- $v := $img.Resize (printf "%dx webp" $t) -}}
+    {{- $src = $src | append (printf "%s %dw" $v.RelPermalink $v.Width) -}}
+    {{- $def = $v.RelPermalink -}}{{- $w = $v.Width -}}{{- $h = $v.Height -}}
+  {{- end -}}
+{{- end -}}
+<img src="{{ $def }}" srcset="{{ delimit $src ", " }}" sizes="{{ .sizes | default "100vw" }}" width="{{ $w }}" height="{{ $h }}" alt="{{ .alt }}"{{ with .classe }} class="{{ . }}"{{ end }}{{ if .prioritaire }} fetchpriority="high"{{ else }} loading="lazy" decoding="async"{{ end }}>
+{{- "" -}}

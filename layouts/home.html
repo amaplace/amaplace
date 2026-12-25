@@ -1,0 +1,57 @@
+{{ define "main" }}
+<section class="hero">
+  {{ with resources.Get site.Params.photo_accueil }}{{ partial "img.html" (dict "img" . "alt" "Le champ de l’AMAP sous un grand ciel bleu" "tailles" (slice 800 1400 2000 2800) "prioritaire" true) }}{{ end }}
+  <div class="cadre hero-texte">
+    <h1>{{ partial "typo.html" .Title }}</h1>
+    <div>
+    <p>{{ .Params.accroche | markdownify }}</p>
+    <div class="boutons">
+      {{ with .Params.bouton_1 }}<a class="bouton clair" href="{{ .lien }}">{{ .texte }}</a>{{ end }}
+      {{ with .Params.bouton_2 }}<a class="bouton contour" href="{{ .lien }}">{{ .texte }}</a>{{ end }}
+    </div>
+    </div>
+  </div>
+</section>
+
+<section class="bandeau-distrib">
+  <div class="cadre">
+    <p><strong>{{ site.Params.distribution.quand }}</strong> <span>{{ site.Params.distribution.lieu }}</span></p>
+    {{ with site.GetPage "/lassociation/les-distributions" }}<a href="{{ .RelPermalink }}">Comment ça marche ?</a>{{ end }}
+  </div>
+</section>
+
+<section id="decouvrir" class="bloc">
+  <div class="cadre intro">
+    <h2>{{ .Params.decouvrir.titre }}</h2>
+    <div class="prose grand">{{ .Params.decouvrir.texte | .RenderString }}</div>
+  </div>
+</section>
+
+{{ with site.GetPage "/nos-producteurs" }}
+<section class="bloc doux">
+  <div class="cadre">
+    <div class="tete-bloc"><h2>{{ .Title }}</h2><a class="lien-fleche" href="{{ .RelPermalink }}">Tous nos produits</a></div>
+    <div class="defile">
+      {{ range where .Pages.ByWeight "Params.groupe" "annee" }}{{ partial "carte-producteur.html" . }}{{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}
+
+<section id="rejoindre" class="bloc fonce">
+  <div class="cadre rejoindre">
+    <h2>{{ .Params.rejoindre.titre }}</h2>
+    <div class="prose grand">{{ .Params.rejoindre.texte | .RenderString }}</div>
+    {{ with site.GetPage "/lassociation/adherer" }}<a class="bouton clair" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}
+  </div>
+</section>
+
+<section class="bloc">
+  <div class="cadre">
+    <div class="tete-bloc"><h2>Événements</h2>{{ with site.GetPage "/news" }}<a class="lien-fleche" href="{{ .RelPermalink }}">Tous les événements</a>{{ end }}</div>
+    <div class="grille-articles">
+      {{ range first 8 (where site.RegularPages "Section" "news").ByDate.Reverse }}{{ partial "carte-article.html" . }}{{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}

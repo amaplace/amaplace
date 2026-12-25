@@ -1,0 +1,17 @@
+<div class="cadre bloc-page seul">
+  <ul class="filtres">
+    <li><a href="{{ (site.GetPage "/news").RelPermalink }}"{{ if eq .page.Section "news" }} aria-current="page"{{ end }}>Tout</a></li>
+    {{ range site.Taxonomies.categories.ByCount }}{{ if gt .Count 1 }}<li><a href="{{ .Page.RelPermalink }}"{{ if eq .Page $.page }} aria-current="page"{{ end }}>{{ .Page.Title }} <small>{{ .Count }}</small></a></li>{{ end }}{{ end }}
+  </ul>
+  {{ $pg := .page.Paginate (.pages.GroupByDate "2006") }}
+  {{ range $pg.PageGroups }}
+  <h2 class="annee">{{ .Key }}</h2>
+  <div class="grille-articles">{{ range .Pages }}{{ partial "carte-article.html" . }}{{ end }}</div>
+  {{ end }}
+  {{ if gt $pg.TotalPages 1 }}
+  <nav class="pages" aria-label="Pagination">
+    {{ with $pg.Prev }}<a href="{{ .URL }}">Plus récents</a>{{ end }}
+    <span>Page {{ $pg.PageNumber }} sur {{ $pg.TotalPages }}</span>
+    {{ with $pg.Next }}<a href="{{ .URL }}">Plus anciens</a>{{ end }}
+  </nav>{{ end }}
+</div>

@@ -1,0 +1,7 @@
+<article class="carte-article">
+  <a href="{{ .RelPermalink }}">
+    <div class="vignette">{{ with partial "photo-page.html" . }}{{ $v := .Fill "640x480 webp" }}<img src="{{ $v.RelPermalink }}" width="640" height="480" alt="" loading="lazy" decoding="async">{{ end }}</div>
+    <h3>{{ partial "typo.html" .LinkTitle }}</h3>
+    <p><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format "2 January 2006" }}</time>{{ $n := 0 }}{{ range .Resources.ByType "image" }}{{ if not (hasPrefix .Name "couverture") }}{{ $n = add $n 1 }}{{ end }}{{ end }}{{ if gt $n 1 }}, {{ $n }} photos{{ end }}</p>
+  </a>
+</article>

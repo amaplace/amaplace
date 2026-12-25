@@ -1,0 +1,5 @@
+{{- $u := .Destination -}}
+{{- if strings.HasPrefix $u "/" }}{{ $u = relURL (strings.TrimPrefix "/" $u) }}
+{{- else }}{{ with .PageInner.Resources.Get $u }}{{ $u = .RelPermalink }}{{ end }}{{ end -}}
+<a href="{{ $u | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text }}</a>
+{{- "" -}}

@@ -1,0 +1,13 @@
+{{- /* {{< galerie >}}                    toutes les photos du dossier
+       {{< galerie dossier="photos" >}}   toutes les photos d'un sous-dossier
+       {{< galerie "01.jpg|Légende" "02.jpg" >}}   photos choisies */ -}}
+{{- $l := slice -}}
+{{- if .IsNamedParams -}}
+  {{- range .Page.Resources.Match (printf "%s/*" (.Get "dossier")) }}{{ $l = $l | append .Name }}{{ end -}}
+{{- else if .Params -}}{{- $l = .Params -}}
+{{- else -}}
+  {{- range .Page.Resources.ByType "image" }}{{ if not (or (hasPrefix .Name "couverture") (in .Name "/")) }}{{ $l = $l | append .Name }}{{ end }}{{ end -}}
+{{- end -}}
+<div class="galerie">
+{{- range $l }}{{ $m := split . "|" }}{{ partial "figure.html" (dict "page" $.Page "nom" (index $m 0) "legende" (index $m 1) "sizes" "(min-width:800px) 420px, 60vw" "tailles" (slice 640)) }}{{ end -}}
+</div>

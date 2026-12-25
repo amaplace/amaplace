@@ -1,0 +1,2 @@
+{{- /* Espaces insécables de la typographie française */ -}}
+{{- return (. | replaceRE ` ([;:!?»])` " $1" | replaceRE `« ` "« " | safeHTML) -}}

@@ -1,0 +1,12 @@
+{{ define "main" }}
+{{ $sur := "" }}{{ with .Parent }}{{ if not .IsHome }}{{ $sur = .LinkTitle }}{{ end }}{{ end }}
+{{ partial "titre-page.html" (dict "titre" .Title "surtitre" $sur) }}
+<div class="cadre bloc-page">
+  <div class="prose">{{ partial "typo.html" .Content }}</div>
+  {{ with .Parent }}{{ if and (not .IsHome) (gt (len .Pages) 1) }}
+  <nav class="voisins" aria-label="{{ .LinkTitle }}">
+    <h2>{{ .LinkTitle }}</h2>
+    <ul>{{ range .Pages }}<li><a href="{{ .RelPermalink }}"{{ if eq . $ }} aria-current="page"{{ end }}>{{ .LinkTitle }}</a></li>{{ end }}</ul>
+  </nav>{{ end }}{{ end }}
+</div>
+{{ end }}

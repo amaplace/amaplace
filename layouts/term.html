@@ -1,0 +1,4 @@
+{{ define "main" }}
+{{ partial "titre-page.html" (dict "titre" .Title "surtitre" "Événements") }}
+{{ partial "liste-articles.html" (dict "page" . "pages" .Pages) }}
+{{ end }}

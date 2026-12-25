@@ -1,0 +1,3 @@
+{{- /* {{< bouton "/contact/" "Nous écrire" >}} */ -}}
+{{- $u := .Get 0 }}{{ if hasPrefix $u "/" }}{{ $u = relURL (strings.TrimPrefix "/" $u) }}{{ else }}{{ with .Page.Resources.Get $u }}{{ $u = .RelPermalink }}{{ end }}{{ end -}}
+<p><a class="bouton" href="{{ $u }}">{{ .Get 1 }}</a></p>

@@ -1,0 +1,6 @@
+{{- /* Photo principale d'une page : champ "photo", sinon première image du dossier */ -}}
+{{- $r := false -}}
+{{- with .Params.photo }}{{ $r = $.Resources.Get . }}{{ end -}}
+{{- if and (not $r) .IsPage }}{{ with .Resources.ByType "image" }}{{ $r = index . 0 }}{{ end }}{{ end -}}
+{{- with $r }}{{ $r = partial "photo.html" . }}{{ end -}}
+{{- return $r -}}

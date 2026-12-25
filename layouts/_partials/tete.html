@@ -1,0 +1,21 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ if .IsHome }}{{ site.Title }} – AMAP de Breuillet{{ else }}{{ .Title }} – {{ site.Title }}{{ end }}</title>
+{{- $d := .Description | default .Params.resume | default (truncate 155 (plainify .Summary)) | default site.Params.description }}
+<meta name="description" content="{{ $d }}">
+<link rel="canonical" href="{{ .Permalink }}">
+<link rel="icon" href="{{ relURL "favicon.svg" }}" type="image/svg+xml">
+<meta property="og:title" content="{{ .Title }}">
+<meta property="og:description" content="{{ $d }}">
+<meta property="og:type" content="{{ if eq .Section "news" }}article{{ else }}website{{ end }}">
+<meta property="og:url" content="{{ .Permalink }}">
+{{- $img := partial "photo-page.html" . | default (resources.Get site.Params.photo_accueil) }}
+{{- with $img }}<meta property="og:image" content="{{ (.Fit "1200x1200 jpg").Permalink }}">{{ end }}
+{{- with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .RelPermalink }}" title="{{ site.Title }}">{{ end }}
+{{- $css := resources.Get "css/style.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}">
+{{- with site.Params }}
+<style>:root{--principale:{{ .couleurs.principale | safeCSS }};--vive:{{ .couleurs.vive | safeCSS }};--accent:{{ .couleurs.accent | safeCSS }};--fond:{{ .couleurs.fond | safeCSS }};--fond-doux:{{ .couleurs.fond_doux | safeCSS }};--texte:{{ .couleurs.texte | safeCSS }};--titres:{{ printf "%q" .polices.titres | safeCSS }};--corps:{{ printf "%q" .polices.texte | safeCSS }}}</style>
+{{- end }}
+{{- $js := resources.Get "js/site.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" defer></script>

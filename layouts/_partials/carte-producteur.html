@@ -1,0 +1,11 @@
+<article class="carte-producteur">
+  <a href="{{ .RelPermalink }}">
+    <div class="vignette">{{ with partial "photo-page.html" . }}{{ $v := .Fill "720x540 webp" }}<img src="{{ $v.RelPermalink }}" width="720" height="540" alt="" loading="lazy" decoding="async">{{ end }}</div>
+    <div class="carte-texte">
+      <h3>{{ .Params.produit | default .Title }}</h3>
+      {{ with .Params.producteur }}<p class="qui">{{ . }}</p>{{ end }}
+      {{ with .Params.resume }}<p>{{ . }}</p>{{ end }}
+      <span class="suite">{{ if .Params.contrats }}Infos et contrat{{ else }}En savoir plus{{ end }}</span>
+    </div>
+  </a>
+</article>

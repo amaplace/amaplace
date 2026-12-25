@@ -1,0 +1,18 @@
+<footer class="pied">
+  <div class="cadre pied-grille">
+    <div>
+      <p class="pied-marque">{{ site.Title }}</p>
+      <p>{{ (site.GetPage "/").Params.accroche | markdownify }}</p>
+    </div>
+    <div>
+      <h2>Distributions</h2>
+      <p>{{ site.Params.distribution.quand }}<br>{{ site.Params.distribution.lieu }}</p>
+      {{ with site.GetPage "/lassociation/les-distributions" }}<p><a href="{{ .RelPermalink }}">Comment ça marche ?</a></p>{{ end }}
+    </div>
+    <div>
+      <h2>Suivez-nous</h2>
+      <ul>{{ range $n, $u := site.Params.reseaux }}<li><a href="{{ $u }}">{{ $n | strings.FirstUpper }}</a></li>{{ end }}
+      <li><a href="mailto:{{ site.Params.contact.email }}">{{ site.Params.contact.email }}</a></li></ul>
+    </div>
+  </div>
+</footer>

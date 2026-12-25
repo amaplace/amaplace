@@ -1,0 +1,4 @@
+{{- /* La photo déjà affichée en haut d'une fiche producteur n'est pas répétée dans le texte */ -}}
+{{- if not (and (eq .PageInner.Section "nos-producteurs") (eq .Destination .PageInner.Params.photo)) -}}
+{{- partial "figure.html" (dict "page" .PageInner "nom" .Destination "legende" .Title "sizes" "(min-width:800px) 720px, 100vw" "tailles" (slice 480 960 1440)) -}}
+{{- end -}}

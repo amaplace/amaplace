@@ -1,0 +1,4 @@
+{{- /* Photo cliquable avec légende. Paramètres : page, nom, legende, sizes, tailles */ -}}
+{{- with .page.Resources.Get .nom -}}{{- with partial "photo.html" . -}}
+<figure style="--r:{{ div (float .Width) .Height }}"><a href="{{ .RelPermalink }}" data-photo>{{ partial "img.html" (dict "img" . "alt" ($.legende | default $.page.Title) "sizes" $.sizes "tailles" $.tailles) }}</a>{{ with $.legende }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>
+{{- end }}{{- else }}{{ errorf "Photo introuvable : %s dans %s" .nom .page.File.Path }}{{ end -}}

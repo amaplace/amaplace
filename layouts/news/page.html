@@ -1,0 +1,14 @@
+{{ define "main" }}
+<header class="titre-page"><div class="cadre">
+  <p class="surtitre">{{ range $i, $t := .GetTerms "categories" }}{{ if $i }}, {{ end }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}</p>
+  <h1>{{ partial "typo.html" .Title }}</h1>
+  <p class="date"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format "2 January 2006" }}</time></p>
+</div></header>
+<div class="cadre bloc-page seul">
+  <div class="prose article">{{ partial "typo.html" .Content }}</div>
+  <nav class="suivants" aria-label="Autres articles">
+    {{ with .PrevInSection }}<a href="{{ .RelPermalink }}"><small>Précédent</small>{{ .LinkTitle }}</a>{{ else }}<span></span>{{ end }}
+    {{ with .NextInSection }}<a href="{{ .RelPermalink }}"><small>Suivant</small>{{ .LinkTitle }}</a>{{ end }}
+  </nav>
+</div>
+{{ end }}

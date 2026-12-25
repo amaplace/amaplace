@@ -1,0 +1,4 @@
+{{- /* Photo brute de téléphone : remise à l'endroit et réduite. Les autres passent telles quelles. */ -}}
+{{- $p := . -}}
+{{- if or (gt $p.Width 1600) (gt $p.Height 1600) }}{{ $p = ($p | images.Filter images.AutoOrient).Fit "1600x1600" }}{{ end -}}
+{{- return $p -}}

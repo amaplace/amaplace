@@ -1,0 +1,6 @@
+{{- /* {{< photo-texte photos="01.jpg 02.jpg" position="droite" >}} texte {{< /photo-texte >}} */ -}}
+{{- $texte := .Inner | .Page.RenderString (dict "display" "block") -}}
+{{- $l := slice -}}{{- range split (.Get "photos") " " }}{{ if not (and (eq $.Page.Section "nos-producteurs") (eq . $.Page.Params.photo)) }}{{ $l = $l | append . }}{{ end }}{{ end -}}
+{{- if $l -}}
+<div class="photo-texte {{ .Get "position" | default "gauche" }}"><div class="photos">{{ range $l }}{{ partial "figure.html" (dict "page" $.Page "nom" . "legende" "" "sizes" "(min-width:800px) 360px, 100vw" "tailles" (slice 480 800)) }}{{ end }}</div><div>{{ $texte }}</div></div>
+{{- else }}{{ $texte }}{{ end -}}
