@@ -6,7 +6,11 @@ lieu: "Bonnelles"
 resume: "La ferme des Clos est située à Bonnelles."
 groupe: "annee"
 weight: 110
-contrats: [{"nom": "Contrat petits fruits", "fichier": "Contrat-petits-fruits-2025-final.pdf"}]
+contrats:
+  - nom: "Contrat petits fruits"
+    fichier: "Contrat-petits-fruits-2025-final.pdf"
+    saison: "mai – septembre 2025"
+    fin: 2025-09-30   # après cette date, la fiche affiche « contrat à venir »
 photo: "01.jpg"
 ---
 

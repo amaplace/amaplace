@@ -5,7 +5,7 @@
       <h3>{{ .Params.produit | default .Title }}</h3>
       {{ with .Params.producteur }}<p class="qui">{{ . }}</p>{{ end }}
       {{ with .Params.resume }}<p>{{ . }}</p>{{ end }}
-      <span class="suite">{{ if .Params.contrats }}Infos et contrat{{ else }}En savoir plus{{ end }}</span>
+      <span class="suite">{{ $c := false }}{{ range .Params.contrats }}{{ if partial "contrat-en-cours.html" . }}{{ $c = true }}{{ end }}{{ end }}{{ if $c }}Infos et contrat{{ else }}En savoir plus{{ end }}</span>
     </div>
   </a>
 </article>

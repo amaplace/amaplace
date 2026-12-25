@@ -6,7 +6,11 @@ lieu: "Saint-Cyr-sous-Dourdan"
 resume: "Daniel, à Saint-Cyr-sous-Dourdan, propose ses pommes de terre à l’AMAP."
 groupe: "annee"
 weight: 90
-contrats: [{"nom": "Contrat pommes de terre", "fichier": "contrat_pdt_evain_2024.pdf"}]
+contrats:
+  - nom: "Contrat pommes de terre"
+    fichier: "contrat_pdt_evain_2024.pdf"
+    saison: "2024"
+    fin: 2024-12-31   # après cette date, la fiche affiche « contrat à venir »
 photo: "01.jpg"
 ---
 

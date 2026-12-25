@@ -6,8 +6,12 @@ lieu: "Le Val-Saint-Germain"
 resume: "Eloïse Le Grand, productrice à la ferme des Sueurs au Val-Saint-Germain."
 groupe: "annee"
 weight: 30
-contrats: [{"nom": "Contrat poulets", "fichier": "AMAPLACE_Contrat-poulets-_2025-2026.pdf"}]
-photo: "couverture.jpg"
+contrats:
+  - nom: "Contrat poulets"
+    fichier: "AMAPLACE_Contrat-poulets-_2025-2026.pdf"
+    saison: "septembre 2025 – juin 2026"
+    fin: 2026-06-12   # après cette date, la fiche affiche « contrat à venir »
+photo: "02.jpg"
 ---
 
 ## Eloise de la Ferme des Sueurs

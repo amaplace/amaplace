@@ -22,8 +22,11 @@
 
 <section id="decouvrir" class="bloc">
   <div class="cadre intro">
-    <h2>{{ .Params.decouvrir.titre }}</h2>
-    <div class="prose grand">{{ .Params.decouvrir.texte | .RenderString }}</div>
+    <div>
+      <h2>{{ .Params.decouvrir.titre }}</h2>
+      <div class="prose grand">{{ .Params.decouvrir.texte | .RenderString }}</div>
+    </div>
+    {{ with .Params.decouvrir.photo }}{{ with $.Resources.Get . }}{{ partial "img.html" (dict "img" . "alt" "Les membres d’AMAPlace réunis" "tailles" (slice 480 960 1400) "sizes" "(min-width:900px) 50vw, 100vw") }}{{ end }}{{ end }}
   </div>
 </section>
 
@@ -42,7 +45,13 @@
   <div class="cadre rejoindre">
     <h2>{{ .Params.rejoindre.titre }}</h2>
     <div class="prose grand">{{ .Params.rejoindre.texte | .RenderString }}</div>
-    {{ with site.GetPage "/lassociation/adherer" }}<a class="bouton clair" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}
+    <ol class="etapes">
+      {{ range .Params.rejoindre.etapes }}<li>
+        <h3>{{ .titre }}</h3>
+        <p>{{ .texte }}</p>
+        {{ with .lien }}{{ $t := .texte }}{{ with site.GetPage .page }}<a href="{{ .RelPermalink }}">{{ $t }}</a>{{ end }}{{ end }}
+      </li>{{ end }}
+    </ol>
   </div>
 </section>
 

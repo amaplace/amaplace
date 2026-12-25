@@ -9,10 +9,16 @@
       {{ with .Params.lieu }}<div><dt>Lieu</dt><dd>{{ . }}</dd></div>{{ end }}
       {{ with .Params.referent }}<div><dt>Référent AMAPlace</dt><dd>{{ . }}</dd></div>{{ end }}
     </dl>{{ end }}
-    {{ with .Params.contrats }}<div class="boutons">{{ range . }}
+    {{ with .Params.contrats }}<ul class="contrats">{{ range . }}
       {{- $u := .url }}{{ if .fichier }}{{ with $.Resources.Get .fichier }}{{ $u = .RelPermalink }}{{ else }}{{ errorf "Contrat introuvable : %s dans %s" .fichier $.File.Path }}{{ end }}{{ end }}
-      <a class="bouton" href="{{ $u }}">Télécharger le {{ .nom | replaceRE "^C" "c" }} (PDF)</a>
-      {{- end }}</div>{{ end }}
+      <li>{{ if partial "contrat-en-cours.html" . }}
+        <a class="bouton" href="{{ $u }}">Télécharger le {{ .nom | replaceRE "^C" "c" }} (PDF)</a>
+        {{ with .saison }}<span>Saison {{ . }}</span>{{ end }}
+      {{ else }}
+        <strong>{{ .nom }} à venir</strong>
+        <span>La saison {{ .saison }} est terminée. <a href="{{ $u }}">Voir le dernier contrat (PDF)</a></span>
+      {{ end }}</li>
+      {{- end }}</ul>{{ end }}
   </div>
   {{ with .Params.photo }}{{ with $.Resources.Get . }}{{ with partial "photo.html" . }}<div class="photo-fiche">{{ partial "img.html" (dict "img" . "alt" $.Title "tailles" (slice 480 960) "sizes" "(min-width:800px) 45vw, 100vw" "prioritaire" true) }}</div>{{ end }}{{ end }}{{ end }}
 </div></header>

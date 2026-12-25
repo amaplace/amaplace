@@ -4,7 +4,7 @@ produit: "Les fraises"
 producteur: "Nicolas Charron"
 lieu: "Venant, Boissy-le-Sec"
 resume: "Ciflorette et Darselect cultivées à deux pas de chez nous, en barquette de 500 g."
-groupe: "moment"
+groupe: "archive"
 weight: 120
 photo: "couverture.jpg"
 ---

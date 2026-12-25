@@ -6,7 +6,11 @@ lieu: "Guérande"
 resume: "Geoffrey fournit AMAPlace en gros sel, fleur de sel et une multitude de fleurs de sel aromatisées."
 groupe: "annee"
 weight: 80
-contrats: [{"nom": "Contrat sel", "fichier": "contrat-sel-2023-PDF.pdf"}]
+contrats:
+  - nom: "Contrat sel"
+    fichier: "contrat-sel-2023-PDF.pdf"
+    saison: "2023"
+    fin: 2023-12-31   # après cette date, la fiche affiche « contrat à venir »
 photo: "couverture.jpg"
 ---
 

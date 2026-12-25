@@ -5,7 +5,11 @@ producteur: "Sophie"
 resume: "Sophie est maraîchère depuis 2020 et pratique une culture sur sol vivant."
 groupe: "annee"
 weight: 10
-contrats: [{"nom": "Contrat légumes", "url": "https://amaplace.net/wp-content/uploads/2025/06/Contrat-legumes-mai-2025-sept-2026.pdf"}]
+contrats:
+  - nom: "Contrat légumes"
+    url: "https://amaplace.net/wp-content/uploads/2025/06/Contrat-legumes-mai-2025-sept-2026.pdf"
+    saison: "mai 2025 – septembre 2026"
+    fin: 2026-09-18   # après cette date, la fiche affiche « contrat à venir »
 referent: "Chloé et Marie-Christine"
 photo: "couverture.jpg"
 ---

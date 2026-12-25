@@ -6,7 +6,11 @@ lieu: "Étampes"
 resume: "Lentilles, pois chiches, haricots secs et quinoa, cultivés à Étampes."
 groupe: "annee"
 weight: 70
-contrats: [{"nom": "Contrat légumineuses", "fichier": "Octobre-2024-CONTRAT-AMAPLACE-legumineuses-1-1.pdf"}]
+contrats:
+  - nom: "Contrat légumineuses"
+    fichier: "Octobre-2024-CONTRAT-AMAPLACE-legumineuses-1-1.pdf"
+    saison: "automne 2024"
+    fin: 2024-10-11   # après cette date, la fiche affiche « contrat à venir »
 photo: "01.jpg"
 ---
 

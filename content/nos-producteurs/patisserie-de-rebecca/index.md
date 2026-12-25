@@ -4,7 +4,7 @@ url: "/nos-producteurs/1407-2/"
 produit: "La pâtisserie"
 producteur: "La Pâtisserie de Rebecca"
 resume: "Rebecca confectionne ses pâtisseries végétales pour notre AMAP."
-groupe: "moment"
+groupe: "archive"
 weight: 140
 photo: "couverture.jpg"
 ---

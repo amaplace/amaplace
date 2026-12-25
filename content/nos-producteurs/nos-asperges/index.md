@@ -4,7 +4,7 @@ produit: "Les asperges vertes"
 producteur: "Nicolas Charron"
 lieu: "Venant, Boissy-le-Sec"
 resume: "Nicolas nous livre ses asperges vertes bio, cultivées à quelques kilomètres de chez nous !"
-groupe: "moment"
+groupe: "archive"
 weight: 130
 photo: "couverture.jpg"
 ---

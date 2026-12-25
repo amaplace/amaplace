@@ -1,0 +1,4 @@
+{{- /* Vrai tant que la date "fin" du contrat n'est pas passée (ou si elle n'est pas renseignée) */ -}}
+{{- $ok := true -}}
+{{- with .fin }}{{ $ok = (time.AsTime .).AddDate 0 0 1 | now.Before }}{{ end -}}
+{{- return $ok -}}

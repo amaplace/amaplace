@@ -25,7 +25,7 @@ Le dépôt est public : les photos brutes de téléphone contiennent souvent le 
 
 ## Mettre à jour un producteur ou un contrat
 
-Chaque producteur a son dossier dans `content/nos-producteurs/`. Pour changer de contrat, déposer le nouveau PDF dans ce dossier et corriger le nom du fichier à la ligne `contrats:` de `index.md`. Pour un PDF hébergé ailleurs, écrire `url:` à la place de `fichier:`.
+Chaque producteur a son dossier dans `content/nos-producteurs/`. Pour changer de contrat, déposer le nouveau PDF dans ce dossier et corriger le nom du fichier dans la partie `contrats:` de `index.md`, avec sa `saison` et sa date de `fin`. Une fois cette date passée, la fiche affiche d’elle-même « contrat à venir » (mise à jour chaque lundi). Pour un PDF hébergé ailleurs, écrire `url:` à la place de `fichier:`.
 
 - `groupe: "annee"` : toute l'année, affiché dans le menu et en accueil
 - `groupe: "moment"` : produit de saison, en bas de « Nos produits »

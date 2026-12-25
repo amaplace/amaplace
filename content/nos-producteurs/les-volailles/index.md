@@ -6,7 +6,15 @@ lieu: "Corbreuse"
 resume: "La ferme du Pignon Blanc est située à Corbreuse."
 groupe: "annee"
 weight: 40
-contrats: [{"nom": "Contrat œufs", "fichier": "Contrat_oeufs_AMAPLACE_2025.pdf"}, {"nom": "Contrat conserves de volailles", "fichier": "Contrat_ConservesVolailles_AMAPLACE_2025.pdf"}]
+contrats:
+  - nom: "Contrat œufs"
+    fichier: "Contrat_oeufs_AMAPLACE_2025.pdf"
+    saison: "2025"
+    fin: 2025-12-19   # après cette date, la fiche affiche « contrat à venir »
+  - nom: "Contrat conserves de volailles"
+    fichier: "Contrat_ConservesVolailles_AMAPLACE_2025.pdf"
+    saison: "2025"
+    fin: 2025-12-20   # après cette date, la fiche affiche « contrat à venir »
 referent: "Laurence"
 photo: "couverture.jpg"
 ---

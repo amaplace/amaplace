@@ -6,7 +6,11 @@ lieu: "Égly"
 resume: "Les Fran’pains, boulangerie bio à Égly, fournit les pains d’AMAPlace."
 groupe: "annee"
 weight: 20
-contrats: [{"nom": "Contrat pain", "fichier": "Contrat-Pain_juillet-dec2025.pdf"}]
+contrats:
+  - nom: "Contrat pain"
+    fichier: "Contrat-Pain_juillet-dec2025.pdf"
+    saison: "juillet – décembre 2025"
+    fin: 2025-12-19   # après cette date, la fiche affiche « contrat à venir »
 photo: "couverture.jpg"
 ---
 

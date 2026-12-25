@@ -6,7 +6,11 @@ lieu: "Loiret"
 resume: "Des fruits en agriculture biologique depuis 1964."
 groupe: "annee"
 weight: 100
-contrats: [{"nom": "Contrat pommes", "fichier": "Contrat-2024-2025-pommes-Amaplace-Breuillet.pdf"}]
+contrats:
+  - nom: "Contrat pommes"
+    fichier: "Contrat-2024-2025-pommes-Amaplace-Breuillet.pdf"
+    saison: "2024-2025"
+    fin: 2025-03-14   # après cette date, la fiche affiche « contrat à venir »
 photo: "01.jpg"
 ---
 

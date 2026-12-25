@@ -6,7 +6,11 @@ lieu: "Guillerval"
 resume: "« Notre passion est de partager notre amour de la nourriture avec tous ceux que nous rencontrons. »"
 groupe: "annee"
 weight: 50
-contrats: [{"nom": "Contrat farine et huile", "fichier": "contrat_hirondelles_2024.pdf"}]
+contrats:
+  - nom: "Contrat farine et huile"
+    fichier: "contrat_hirondelles_2024.pdf"
+    saison: "2024"
+    fin: 2024-12-31   # après cette date, la fiche affiche « contrat à venir »
 photo: "couverture.jpg"
 ---
 
