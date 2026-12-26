@@ -3,7 +3,7 @@
 #  Tout ce qui se personnalise sans toucher au code est ici.
 # ─────────────────────────────────────────────────────────────
 
-baseURL = "https://nicolasaunai.github.io/amaplace/"
+baseURL = "https://amaplace.github.io/amaplace/"
 title = "AMAPlace"
 locale = "fr"
 defaultContentLanguage = "fr"
