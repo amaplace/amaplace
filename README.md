@@ -62,4 +62,4 @@ brew install hugo
 hugo server
 ```
 
-Puis ouvrir http://localhost:1313/amaplace/. Pour créer un article depuis un modèle : `hugo new content news/2026-01-09-distribution-du-9-janvier-2026`.
+Puis ouvrir http://localhost:1313/. Pour créer un article depuis un modèle : `hugo new content news/2026-01-09-distribution-du-9-janvier-2026`.
