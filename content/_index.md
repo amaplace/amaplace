@@ -7,7 +7,6 @@ bouton_2: { texte: "Nous rejoindre", lien: "#rejoindre" }
 
 decouvrir:
   titre: "Découvrez AMAPlace"
-  photo: "groupe.jpg"   # fichier placé dans content/
   texte: "AMAPlace est une AMAP, une [association](/lassociation/) à but non lucratif, souhaitant mettre en relation directe et privilégiée des [producteurs](/nos-producteurs/) de produits comestibles variés et de haute-qualité et des consommateurs engagés, aux alentours de Saint-Yon, Breuillet, Courson-Monteloup. AMAPlace espère ainsi contribuer à nouer une relation producteurs – consommateurs qui soit proche, respectueuse, équitable, et solidaire, pour chacun."
 
 rejoindre:

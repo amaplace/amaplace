@@ -22,11 +22,8 @@
 
 <section id="decouvrir" class="bloc">
   <div class="cadre intro">
-    <div>
-      <h2>{{ .Params.decouvrir.titre }}</h2>
-      <div class="prose grand">{{ .Params.decouvrir.texte | .RenderString }}</div>
-    </div>
-    {{ with .Params.decouvrir.photo }}{{ with $.Resources.Get . }}{{ partial "img.html" (dict "img" . "alt" "Les membres d’AMAPlace réunis" "tailles" (slice 480 960 1400) "sizes" "(min-width:900px) 50vw, 100vw") }}{{ end }}{{ end }}
+    <h2>{{ .Params.decouvrir.titre }}</h2>
+    <div class="prose grand">{{ .Params.decouvrir.texte | .RenderString }}</div>
   </div>
 </section>
 
