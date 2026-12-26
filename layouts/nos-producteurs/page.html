@@ -11,12 +11,12 @@
     </dl>{{ end }}
     {{ with .Params.contrats }}<ul class="contrats">{{ range . }}
       {{- $u := .url }}{{ if .fichier }}{{ with $.Resources.Get .fichier }}{{ $u = .RelPermalink }}{{ else }}{{ errorf "Contrat introuvable : %s dans %s" .fichier $.File.Path }}{{ end }}{{ end }}
-      <li>{{ if partial "contrat-en-cours.html" . }}
+      <li>{{ if and $u (partial "contrat-en-cours.html" .) }}
         <a class="bouton" href="{{ $u }}">Télécharger le {{ .nom | replaceRE "^C" "c" }} (PDF)</a>
         {{ with .saison }}<span>Saison {{ . }}</span>{{ end }}
       {{ else }}
         <strong>{{ .nom }} à venir</strong>
-        <span>La saison {{ .saison }} est terminée. <a href="{{ $u }}">Voir le dernier contrat (PDF)</a></span>
+        <span>La saison {{ .saison }} est terminée.{{ with $u }} <a href="{{ . }}">Voir le dernier contrat (PDF)</a>{{ end }}</span>
       {{ end }}</li>
       {{- end }}</ul>{{ end }}
   </div>

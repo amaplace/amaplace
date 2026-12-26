@@ -10,10 +10,6 @@ La première distribution des asperges vertes aura lieu le 17/04/2020. Les frais
 
 Si vous souhaitez passer commande, voici le contrat à télécharger, à imprimer, à remplir et à signer. Tout les détails pour choisir la quantité de produit et le nombre de distributions se trouve dedans. Également pour les paiements (par chèque) qui se font en deux étapes.
 
-[2020-contrat-asperges-fraises-venant.pdf](https://amaplace.net/wp-content/uploads/2020/04/2020-contrat-v3-signed.pdf)
-
-[Télécharger](https://amaplace.net/wp-content/uploads/2020/04/2020-contrat-v3-signed.pdf)
-
 Le contrat et le premier chèque sous enveloppe (marqué Asperges/Fraises) peut être déposé pendant les distributions d’AMAPlace. \
 Pour gagner en efficacité, si vous pouvez prendre en **photo (ou scanner)** le **chèque** et la **deuxième page du contrat** bien remplie et signée, envoyez **par mail** à notre référant, Patrick Boettcher (*[pbf@posteo.eu](mailto:pbf@posteo.eu)*). Votre commande sera prise en compte à partir de ce moment.
 
